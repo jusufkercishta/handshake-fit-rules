@@ -26,7 +26,7 @@ To run the tests, use `node --test` with Node 20 or newer.
 
 ## How I worked with AI
 
-I picked the problem from my own internship search, and chose this direction from a few options Claude suggested. Claude then designed the flow, wrote the code, the tests, the sample data and the first draft of this README, and tested it in a browser.
+I picked the problem from my own internship search experience, and chose this direction from a few options Claude suggested.
 
 ## One choice in my code
 
