@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fit rules: a Handshake feature prototype</title>
+  <meta name="description" content="A student prototype of a smarter Hide job. Uses made-up data and is not affiliated with Handshake.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23d3fb52'/><path d='M9 11h14M12 16h8M15 21h2' stroke='%23121212' stroke-width='3' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8h14M8 12.5h8M11 17h2"/></svg></span>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      <input id="search" type="search" placeholder="Search jobs" aria-label="Search jobs">
+    </label>
+    <span class="avatar" id="avatar"></span>
+  </header>
+
+  <!-- The other sections are here for context only, so they aren't links. -->
+  <ul class="sidenav" aria-label="Sections">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>Home</li>
+    <li aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.500V5h6v2.500M3.500 13h17"/></svg>Jobs</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.500" width="16" height="14.500" rx="2"/><path d="M4 10.500h16M8.500 3v4M15.500 3v4"/></svg>Events</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V4h9v16M14 9h5v11M3 20h18M8 8h3M8 12h3M8 16h3"/></svg>Employers</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4z"/></svg>Inbox</li>
+  </ul>
+
+  <main id="main">
+    <div class="filters">
+      <ul class="pills" aria-label="Filters applied">
+        <li>Internship</li><li>Electrical Engineering</li><li>Michigan or remote</li>
+      </ul>
+      <div class="rules" id="rules"></div>
+    </div>
+    <section class="list" aria-label="Job results">
+      <div class="count" id="count" role="status"></div>
+      <div id="notice" role="status"></div>
+      <ul class="cards" id="cards"></ul>
+    </section>
+    <section class="detail" id="detail" aria-label="Job details" tabindex="-1"></section>
+  </main>
+
+  <dialog id="hide-dialog" aria-labelledby="hide-title"></dialog>
+  <dialog id="review-dialog" aria-labelledby="review-title"></dialog>
+
+  <div class="badge"><i></i>Prototype with made-up data<button id="reset" type="button">Start over</button></div>
+
+  <script src="src/data.js"></script>
+  <script src="src/rules.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
